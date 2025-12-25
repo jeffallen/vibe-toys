@@ -1,0 +1,9 @@
+# Binary
+telnet-disk
+
+# Test disk images
+*.img
+
+# IDE
+.idea/
+.vscode/
